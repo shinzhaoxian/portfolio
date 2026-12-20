@@ -6,7 +6,7 @@ export default function Home() {
     <section className="tt-cover">
       {/* 자기소개 한 문장 */}
       <div className="tt-cover-top">
-        <p className="tt-eyebrow">PLANNING · MARKETING · B2B</p>
+        <p className="tt-eyebrow">BUSINESS PLANNING · DATA ANALYSIS · PROCESS IMPROVEMENT</p>
         <h1 className="tt-cover-title">
           {PROFILE.intro} 
         </h1>
